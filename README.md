@@ -12,6 +12,8 @@ This is an add-on for
 closed in 2026 for low interest, noting that the functions are easy to rebuild from Inigo
 Quilez's formulas. This add-on is that rebuild, tested against Godot's own physics.
 
+![The 2D demo: signed distance field of five shapes, with closest points and normals](media/thumbnail.png)
+
 Typical uses: gravity or magnet forces around capsule, box or torus shaped objects, the
 nearest surface to snap or teleport to, "how deep inside this area am I", time to impact
 (`distance / speed`), ray marching against colliders.
@@ -86,6 +88,8 @@ The torus lies in its local XZ plane around the Y axis, like `TorusMesh`.
 This exact script is part of the tests (`test/gravity_ball.gd`): a ball dropped next to a
 tilted capsule planet comes to rest on the closest surface point.
 
+![The 3D demo: balls falling towards the closest surface of a capsule, a torus and a box](media/screenshot_3d.png)
+
 ```gdscript
 extends RigidBody3D
 
@@ -134,6 +138,19 @@ func nearest_surface(space: PhysicsDirectSpaceState3D, point: Vector3, max_dista
 Call it from `_physics_process` with `get_world_3d().direct_space_state`. It looks at
 32 overlapping shapes at most (a body with several shapes can take several of them) and
 skips objects that are not `CollisionObject3D` (such as `GridMap`).
+
+## Demos
+
+Open the repository folder as a Godot project to run them. They are not part of the
+add-on.
+
+- `demo/sdf_2d.tscn`: colors every pixel by its signed distance to the five shapes of one
+  body (blue inside, orange outside, white outline) and shows `query_object()` for the
+  mouse position: the closest point, the normal (green) and the distance.
+- `demo/gravity_3d.tscn`: balls fall towards the closest surface of a capsule, a box and a
+  torus, colored like the planet that pulls them. Press R to drop them again.
+
+The two pictures in this README are screenshots of these scenes in Godot 4.7.2.
 
 ## Transforms
 

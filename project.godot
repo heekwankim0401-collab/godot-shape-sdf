@@ -9,3 +9,8 @@ config/name="Shape SDF (test project)"
 config/version="1.0.0"
 run/main_scene="res://test/tests.tscn"
 config/features=PackedStringArray("4.2")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
