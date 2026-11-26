@@ -1,0 +1,11 @@
+; Engine configuration file.
+; Test project for the "Shape SDF" add-on.
+
+config_version=5
+
+[application]
+
+config/name="Shape SDF (test project)"
+config/version="1.0.0"
+run/main_scene="res://test/tests.tscn"
+config/features=PackedStringArray("4.2")
