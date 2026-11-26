@@ -33,13 +33,18 @@ if not hit.is_empty():
    available once the editor has scanned the files. If the editor does not know them
    yet, use **Project > Reload Current Project**.
 
-### From the Godot Asset Store
+### From the official asset catalogs
 
-Shape SDF was submitted to the
-[Godot Asset Store](https://store.godotengine.org/asset/khkhk/shape-sdf/) on 2026-11-26
-and is waiting for review. The link works once it is approved. In Godot 4.7 and later it
-also shows up in the editor's Asset Store tab. It installs the same `addons/shape_sdf/`
-folder, with nothing to enable.
+Shape SDF was submitted to both official catalogs on 2026-11-26 and is waiting for
+review. The links work once it is approved.
+
+- [Godot Asset Store](https://store.godotengine.org/asset/khkhk/shape-sdf/): also the
+  Asset Store tab in Godot 4.7 and later.
+- [Godot Asset Library (search for "Shape SDF")](https://godotengine.org/asset-library/asset?filter=Shape+SDF):
+  also the AssetLib tab in Godot 4.2 to 4.6. The direct link gets its number when the
+  asset is approved.
+
+Both install the same `addons/shape_sdf/` folder, with nothing to enable.
 
 ## API
 
