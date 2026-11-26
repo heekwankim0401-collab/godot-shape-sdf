@@ -33,6 +33,13 @@ if not hit.is_empty():
    클래스를 바로 쓸 수 있습니다. 에디터가 아직 클래스를 모르면 프로젝트 메뉴의
    **Reload Current Project**(현재 프로젝트 다시 불러오기)를 실행합니다.
 
+### Godot 에셋 스토어에서 설치
+
+Shape SDF는 2026-11-26에 [Godot 에셋 스토어](https://store.godotengine.org/asset/khkhk/shape-sdf/)에
+제출했고, 지금 검토를 기다리고 있습니다. 링크는 승인된 뒤에 열립니다. Godot 4.7 이상에서는
+에디터의 Asset Store 탭에서도 보입니다. 같은 `addons/shape_sdf/` 폴더가 설치되며, 켤 것은
+없습니다.
+
 ## API
 
 모든 함수는 정적 함수입니다. 위치, 변환, 거리는 모두 같은 공간(보통 전역 공간)의 값입니다.
