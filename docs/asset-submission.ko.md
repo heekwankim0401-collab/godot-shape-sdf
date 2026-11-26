@@ -8,13 +8,23 @@ Shape SDF를 Godot 공식 에셋 배포처 두 곳에 올릴 때 넣을 값과 �
 | 배포처 | 상태 | 관리 주소 |
 | --- | --- | --- |
 | 예전 에셋 라이브러리 | 제출함, 모더레이터 검토 대기(번호 25124) | https://godotengine.org/asset-library/asset/edit/25124 |
-| 새 에셋 스토어(베타) | 준비만 함, 제출하지 않음 | |
+| 새 에셋 스토어(베타) | 검토 요청함, 상태 "Pending"(버전 1.0.0은 "Pending Approval") | https://store.godotengine.org/asset/khkhk/shape-sdf/manage/ |
 
 예전 라이브러리에는 아래 표의 값 그대로 제출했습니다. Download Commit은
 `675bd25c3e4b6cd795c95071516fe490ff33fbe2`이고, 사이트가 계산한 다운로드 주소는
 `https://github.com/heekwankim0401-collab/godot-shape-sdf/archive/675bd25c3e4b6cd795c95071516fe490ff33fbe2.zip`입니다.
 이 zip에 `addons/shape_sdf/` 파일 7개만 들어 있는 것을 확인했습니다. 승인되기 전에는 검색에
 나오지 않으며, 결과는 에셋 라이브러리의 Feed에서 확인합니다.
+
+스토어에는 같은 날 사용자 Chrome(Godot 계정)에서 아래 값으로 올리고 검토를 요청했습니다.
+퍼블리셔 `KHKHK`, 애셋 슬러그 `shape-sdf`, 버전 `1.0.0`(안정판, 최소 Godot 4.2, 최대 없음,
+`dist/shape_sdf-1.0.0.zip` 10,168바이트, 커밋 675bd25의 애드온과 같은 내용). 계획과 달라진 점은
+두 가지입니다.
+
+- 태그: `Physics`, `Math`, `GDScript`, `3D`, `2D` 다섯 개. `Gravity`는 추천 목록에 기존 태그로
+  나오지 않고 새 태그로 들어가서 뺐습니다.
+- Media: `screenshot_3d.webp`와 함께 `thumbnail.webp`(2D 화면)도 올려서 두 장입니다. Media 칸은
+  파일을 한 번에 하나만 받으므로, 한 장씩 올리고 그때마다 Save를 눌러야 합니다.
 
 ## 어디에 올리나
 
@@ -103,7 +113,7 @@ store.godotengine.org의 Upload Asset에서 시작합니다. Godot Account(sso.g
 | --- | --- |
 | Asset Summary | `Signed distance, closest surface point and normal from a point to 2D and 3D physics shapes.`(91자) |
 | Detailed Description | 아래 "설명" |
-| Tags | 추천 목록에 있는 것 중 `Physics`, `Math`, `GDScript`, `2D`, `3D`, `Gravity` |
+| Tags | `Physics`, `Math`, `GDScript`, `3D`, `2D`(추천 목록에서 클릭해 넣음) |
 | Type | `Addon (tools, assets, etc...)` |
 | License | `MIT` |
 | Source Code URL | `https://github.com/heekwankim0401-collab/godot-shape-sdf` |
@@ -120,7 +130,7 @@ store.godotengine.org의 Upload Asset에서 시작합니다. Godot Account(sso.g
 | --- | --- |
 | Store Thumbnail | `media/thumbnail.webp`(1280×720, 97KB) |
 | Featured Image | 비움(썸네일이 대신 쓰임) |
-| Media | `media/screenshot_3d.webp`(1280×720, 54KB) |
+| Media | `media/screenshot_3d.webp`(54KB), `media/thumbnail.webp`(97KB). 둘 다 1280×720 |
 
 - 스토어 이미지는 16:9, 1280×720 이상, 600KB 이하여야 합니다. `media/thumbnail.png`는
   747KB라서 스토어에는 같은 화면의 WebP를 씁니다.
