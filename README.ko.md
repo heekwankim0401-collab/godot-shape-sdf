@@ -35,14 +35,11 @@ if not hit.is_empty():
 
 ### 공식 에셋 배포처에서 설치
 
-Shape SDF는 2026-11-26에 공식 배포처 두 곳에 제출했고, 지금 검토를 기다리고 있습니다. 아래
-링크는 승인된 뒤에 열립니다.
-
-- [Godot 에셋 스토어](https://store.godotengine.org/asset/khkhk/shape-sdf/): Godot 4.7 이상
-  에디터의 Asset Store 탭에서도 보입니다.
-- [Godot 에셋 라이브러리("Shape SDF" 검색)](https://godotengine.org/asset-library/asset?filter=Shape+SDF):
-  Godot 4.2~4.6 에디터의 AssetLib 탭에서도 보입니다. 애셋 페이지의 고유 번호는 승인될 때
-  정해지므로 지금은 검색 링크를 걸었습니다.
+- [Godot 에셋 라이브러리](https://godotengine.org/asset-library/asset/5633): 승인되었습니다.
+  Godot 4.2~4.6 에디터의 AssetLib 탭에서도 보입니다.
+- [Godot 에셋 스토어](https://store.godotengine.org/asset/khkhk/shape-sdf/): 2026-11-26에
+  제출했고 아직 검토 중입니다. 링크는 승인된 뒤에 열립니다. Godot 4.7 이상 에디터의 Asset Store
+  탭에서도 보입니다.
 
 어느 쪽으로 받든 같은 `addons/shape_sdf/` 폴더가 설치되며, 켤 것은 없습니다.
 
